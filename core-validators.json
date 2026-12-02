@@ -1,7 +1,7 @@
 {
   "version": 1,
   "network": "tex",
-  "updated_at": "2026-12-02T03:05:42Z",
+  "updated_at": "2026-12-02T04:08:08Z",
   "sticky_leader_id": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
   "chain_rules_fp": "a38003f13ff7ef7e5695208101be2d528fe89809e3e5ddc9cfd5459e24303a86",
   "validators": [
@@ -26,5 +26,7 @@
     "Enough for a remote to catch up: set TEX_CONSENSUS_PEERS from this file.",
     "Still apply network-allowlist.json for the full TEX_VALIDATORS voting set (must include you after admission).",
     "Raw: https://raw.githubusercontent.com/fortzADA/tex-network-allowlist/main/core-validators.json"
-  ]
+  ],
+  "signer": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
+  "signature": "59dd8f063e29b25389d12bf45eaed3cdb9f9ca7df84378572d1e0f924984d8c619fb8348178e71b8cfa8e343fbebf54a260fef55029239bcd9139f3d4449fd05"
 }
