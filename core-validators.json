@@ -1,23 +1,23 @@
 {
   "version": 1,
   "network": "tex",
-  "updated_at": "2026-12-02T04:15:59Z",
+  "updated_at": "2026-12-02T15:27:09Z",
   "sticky_leader_id": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
   "chain_rules_fp": "a38003f13ff7ef7e5695208101be2d528fe89809e3e5ddc9cfd5459e24303a86",
   "validators": [
     {
       "id": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
-      "peer": "104.173.195.217:19001",
+      "peer": "104.173.201.199:19001",
       "name": "v1 / sticky leader"
     },
     {
       "id": "3840426d0a561c27e28b724b581ab2af5dc26e6cd7c6edb0b7fae90335f5b724",
-      "peer": "104.173.195.217:19002",
+      "peer": "104.173.201.199:19002",
       "name": "v2"
     },
     {
       "id": "3646de47c3d6717d0d5e92fda89e8c4583830b5d4ed073a0bffeb4187054de1c",
-      "peer": "104.173.195.217:19003",
+      "peer": "104.173.201.199:19003",
       "name": "v3"
     }
   ],
@@ -28,5 +28,5 @@
     "Raw: https://raw.githubusercontent.com/fortzADA/tex-network-allowlist/main/core-validators.json"
   ],
   "signer": "5b31ad6477408ca017d30f9b625778ecf653be17d751f5295a1f194ecc540a06",
-  "signature": "2615bca03d0d94d0aa202155c1dcca0ecf2732db2dae0ce25bd62cddf22a7279aae548b609e97fe328bd05fea70ea4fc2bfb94733c3268b23d23f98bf7d3020c"
+  "signature": "ebe7f6819768e9c47734dd676ef56979e79dbc8607aa809fcf954b10a7a92f555cde451cb061ddbb10401e316cd744ef7c03ac521c666b5e9e4841a19f32ea02"
 }
