@@ -1,7 +1,7 @@
 {
   "version": 1,
   "network": "tex",
-  "updated_at": "2026-12-02T04:08:08Z",
+  "updated_at": "2026-12-02T04:15:59Z",
   "sticky_leader_id": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
   "chain_rules_fp": "a38003f13ff7ef7e5695208101be2d528fe89809e3e5ddc9cfd5459e24303a86",
   "core": [
@@ -62,6 +62,6 @@
     "Core-only: https://raw.githubusercontent.com/fortzADA/tex-network-allowlist/main/core-validators.json",
     "Fetch from a running API: GET /network-allowlist.json \u00b7 GET /core-validators.json"
   ],
-  "signer": "28b6f40ea607e6aa26cc9fc26092c34a6bd7f72e2ee74093ec29cd4e09daf476",
-  "signature": "b94c029ba05af9c85e831c0fa72a04edd39ede60eccaa477534f1f4fb6f9c73a62cbf553cdb1f86535343b945752ca2b49673888746aee587212f567bcd7870e"
+  "signer": "5b31ad6477408ca017d30f9b625778ecf653be17d751f5295a1f194ecc540a06",
+  "signature": "f0265d75fbe35ab5114e873e619171f84a0fc62a9405190ae64d54ac0bf9bceda2d5265b9d29cf6a5c099702e2beb8b5a13d22ac6d0006788bb4e2096661c20d"
 }
