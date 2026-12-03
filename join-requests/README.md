@@ -11,7 +11,8 @@ New validators **do not** edit `network-allowlist.json`.
 {
   "id": "<64-hex-ed25519-pubkey>",
   "peer": "<dialable-host:port>",
-  "name": "alice-v7"
+  "name": "alice-v7",
+  "pq_public_key": "<3904-hex ML-DSA-65 pubkey>"
 }
 ```
 
@@ -23,6 +24,7 @@ Rules:
 - `id` — 64 lowercase hex pubkey (never your seed)
 - `peer` — dialable `host:port` (Tailscale IP or public IP; not `0.0.0.0`)
 - `name` — short label for operators
+- `pq_public_key` — your node's ML-DSA-65 (post-quantum) public key, derived from your validator seed. On v0.1.18+ get it with `curl -s http://127.0.0.1:8080/v1/consensus/pq-key` (use your `TEX_PORT`). Optional for now; required before the post-quantum checkpoint fork activates.
 
 ## Operator
 
